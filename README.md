@@ -31,10 +31,8 @@ I am a dedicated researcher and educator currently pursuing my Master of Enginee
 * 📧 **Email:** [sindhu162003@gmail.com](mailto:sindhu162003@gmail.com) 
 * 🔗 **LinkedIn:** [linkedin.com/in/sindhu-16s/](https://www.linkedin.com/in/sindhu-16s/) 
 * 🎓 **Google Scholar:** [My Citations](https://scholar.google.com/citations?user=En5crPkAAAAJ) 
-* 🏆 **LeetCode:** [Solve with Me](https://leetcode.com/u/sindhu_p)
 
----
 
-### 📊 GitHub Stats
-![Sindhu's GitHub stats](https://github-readme-stats.vercel.app/api?username=SINDHUF07&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SINDHUF07&layout=compact&theme=radical)
+
+
+
